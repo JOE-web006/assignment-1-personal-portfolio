@@ -1,0 +1,156 @@
+
+#bg-one{
+background-color: rgb(0 , 0 ,0);
+width: 100%;
+height: 20%;
+border-radius: 20px;
+}
+.header h1{
+    color: white;
+    text-align: center;
+}
+
+.main{
+    color:lightgoldenrodyellow;
+    text-align: center;
+}
+.links{
+    text-align: center;
+    }
+.links a{
+    text-decoration: none;
+    color: white;
+}
+.links button{
+    background-color: transparent;
+    border-radius: 30px;
+}
+.head-About h1 {
+  color: rgb(128, 53, 116);
+}
+
+.imgs {
+  width: 30%;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.imgs img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-text {
+  width: 40%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.buttons button {
+  background-color:rgb(128, 53, 116);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+.buttons a {
+  color: white;
+  text-decoration: none;
+}
+
+.head-skills h1{
+    color: rgb(128, 53, 116);
+}
+.html-one{
+width: 24%;
+display: inline-block;
+background-color: rgb(193, 193, 245);
+}
+.html-one h2{
+    color: aqua;
+}
+.css{
+    width: 24%;
+    background-color: rgb(193, 193, 245);
+display: inline-block;
+}
+.css h2{
+    color: aqua;
+}
+.js{
+    width: 24%;
+background-color: rgb(193, 193, 245);
+display: inline-block;
+}
+.js h2{
+    color: aqua;
+}
+.React{
+    width: 24%;
+background-color: rgb(193, 193, 245);
+display: inline-block;
+}
+.React h2{
+    color: aqua;
+}
+#Experience{
+    width: 100%;
+}
+.head-experience h1{
+    color: rgb(128, 53, 116);
+}
+.img-ex-one{
+    display:  inline-block;
+}
+.contant-ex-one{
+    display: inline-block;  
+    width: 30%; 
+}
+.img-ex-one{
+    width: 10%;
+}
+.img-ex-one img{
+     width: 120px;
+     border-radius: 50%;
+}
+
+.contant-ex-one h3{
+    color: aqua;
+}
+.img-ex-two{
+    display:  inline-block;
+     width: 10%;
+}
+.img-ex-two img{
+       width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.contant-ex-two{
+    display: inline-block;
+       width: 30%; 
+
+}
+.contant-ex-two h3{
+    color: aqua;
+}
+#ContantMe{
+    background-color: rgb(9, 9, 9);
+    color: white;
+    border-radius: 10px;
+}
+.links-of-contant a{
+    background-color: transparent;
+    color: oklab(white);
+    text-decoration: none;
+}
+.links-of-contant button{
+    background-color: transparent;
+    border-radius: 20px;
+}
+
+
+
